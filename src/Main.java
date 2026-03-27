@@ -9,6 +9,7 @@ public class Main {
         sc.nextLine();
         System.out.println("здраствуите введите число:");
 
+
         switch (choice) {
             case 1 -> factorialsquer(sc.nextInt(), 0 );
             case 2 -> sumarr(sc.nextInt(),0, arr);
